@@ -27,3 +27,9 @@ This repository is released under [The Unlicense](LICENSE), formalizing the mani
 ## Credits and support
 
 Written by [Quincy Nyan](https://github.com/quincynyan). You can support the author by sharing or linking to the online edition, and by sending feedback or corrections through [GitHub Issues](https://github.com/quincynyan/manifesto/issues).
+
+Support Quincy on your preferred platform:
+
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsor-EA4AAA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sponsors/quincynyan)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/quincynyan)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/quincynyan)
